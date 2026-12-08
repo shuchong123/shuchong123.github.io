@@ -7,7 +7,7 @@
 <style>
 :root{color-scheme:light;background:#f5f8fa;color:#19303b;font:17px/1.65 system-ui,sans-serif}
 body{margin:0} main,footer{max-width:760px;margin:auto;padding:0 24px}
-header{padding:64px 0 32px;border-bottom:1px solid #b9cdd7}
+header{padding:64px 0 32px;border-bottom:1px solid #b9cdd7;display:flex;align-items:flex-start;justify-content:space-between;gap:24px} .portrait{width:clamp(76px,19vw,140px);height:auto;display:block;border-radius:8px} @media(max-width:540px){header{padding-top:30px;gap:12px}h1{font-size:2.4rem}}
 h1,h2,h3{line-height:1.18} h1{font-size:clamp(2.7rem,8vw,4.5rem);margin:0}
 h2{margin-top:2rem} p{max-width:67ch} a{color:#00586b;text-underline-offset:.18em}
 article{margin:1rem 0;padding:1rem 1.2rem;background:white;border-left:3px solid #398395}
@@ -16,11 +16,11 @@ article h3{margin:.2rem 0} footer{padding-top:30px;padding-bottom:36px}
 </head>
 <body>
 <main>
-<header>
+<header><div>
 <h1>Yehao Fang</h1>
 <p>3D spatial perception, motion planning, and autonomous systems</p>
 <a href="https://github.com/shuchong123">GitHub profile</a>
-</header>
+</div><img class="portrait" src="portrait.webp" alt="Portrait of Yehao Fang" width="295" height="413"></header>
 <section>
 <h2>Research interests</h2>
 <p>I studied automation at Beijing Institute of Technology. My research interests include multi-sensor 3D mapping and motion planning under geometric and dynamic constraints. I am interested in how speed and turning limits affect the routes available to an autonomous vehicle.</p>
