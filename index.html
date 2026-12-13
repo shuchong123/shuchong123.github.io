@@ -3,58 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yehao Fang | Research</title>
+<title>Yehao Fang | 3D Perception and Motion Planning</title>
+<meta name="description" content="Yehao Fang's research on indoor mapping, spatial perception and motion planning for autonomous systems.">
 <style>
-:root{color-scheme:light;background:#f5f8fa;color:#19303b;font:17px/1.65 system-ui,sans-serif}
-body{margin:0} main,footer{max-width:760px;margin:auto;padding:0 24px}
-header{padding:64px 0 32px;border-bottom:1px solid #b9cdd7;display:flex;align-items:flex-start;justify-content:space-between;gap:24px} .portrait{width:clamp(76px,19vw,140px);height:auto;display:block;border-radius:8px} @media(max-width:540px){header{padding-top:30px;gap:12px}h1{font-size:2.4rem}}
-h1,h2,h3{line-height:1.18} h1{font-size:clamp(2.7rem,8vw,4.5rem);margin:0}
-h2{margin-top:2rem} p{max-width:67ch} a{color:#00586b;text-underline-offset:.18em}
-article{margin:1rem 0;padding:1rem 1.2rem;background:white;border-left:3px solid #398395}
-article h3{margin:.2rem 0} footer{padding-top:30px;padding-bottom:36px}
+*{box-sizing:border-box}
+body{margin:0;color:#20323c;background:#fff;font:16px/1.62 system-ui,sans-serif}
+main{max-width:910px;margin:auto;padding:62px 32px 80px}
+header,.project{display:grid;grid-template-columns:1fr 148px;align-items:center;gap:38px}
+header img{width:100%;border-radius:5px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.03em;line-height:1.12;margin:0}
+h1{font-size:clamp(42px,6vw,65px)}
+h2{font-size:32px;margin-bottom:19px}
+h3{font-size:18px;line-height:1.38;margin:0 0 5px}
+p{margin:6px 0}
+header p{font-size:19px;margin:12px 0 19px;color:#435968}
+a{color:#006a67;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#9b422c}
+nav,.links{display:flex;flex-wrap:wrap;gap:7px 18px;font-size:14px;font-weight:600}
+section{margin-top:34px;border-top:1px solid #d7e1e3;padding-top:26px}
+article+article{margin-top:24px}
+article p{font-size:15px;color:#435461}
+.meta{font-size:13px;color:#8b402b;font-weight:650;margin-bottom:5px}
+.project{grid-template-columns:32% 1fr;gap:26px}
+.project img,.project svg{width:100%;display:block;border-radius:4px}
+.project img{max-height:205px;object-fit:contain}
+ul{padding-left:20px}
+@media(max-width:620px){main{padding:32px 20px}header{grid-template-columns:1fr 86px;gap:14px;align-items:start}header p{font-size:16px}nav{grid-column:1/-1}.project{grid-template-columns:1fr;gap:12px}.project img,.project svg{max-width:310px;margin:auto}h2{font-size:28px}}
 </style>
 </head>
-<body>
-<main>
-<header><div>
-<h1>Yehao Fang</h1>
-<p>3D spatial perception, motion planning, and autonomous systems</p>
-<a href="https://github.com/shuchong123">GitHub profile</a>
-</div><img class="portrait" src="portrait.webp" alt="Portrait of Yehao Fang" width="295" height="413"></header>
-<section>
-<h2>Research interests</h2>
-<p>I studied automation at Beijing Institute of Technology. My research interests include multi-sensor 3D mapping and motion planning under geometric and dynamic constraints. I am interested in how speed and turning limits affect the routes available to an autonomous vehicle.</p>
+<body><main>
+<header>
+<div><h1>Yehao Fang</h1>
+<p>3D Spatial Perception, Kinodynamic Motion Planning, and Embodied AI</p>
+<nav aria-label="Contact and academic links">
+<a href="mailto:1547579377@qq.com">Email</a>
+<a href="https://github.com/shuchong123">GitHub</a>
+<a href="https://scholar.google.com/scholar?q=%22Yehao+Fang%22+%22Hongbin+Ma%22">Google Scholar search</a>
+<a href="https://www.researchgate.net/search/publication?q=Executable%203D%20Path%20Planning%20with%20Constrained%20Lazy%20Theta%20Star">ResearchGate search</a>
+<a href="Yehao-Fang-CV.pdf">CV (PDF)</a>
+</nav></div>
+<img src="portrait.webp" alt="Yehao Fang">
+</header>
+<section><h2>About</h2>
+<p>I received my B.Eng. in Automation from Beijing Institute of Technology in 2025 as a member of the Xu Teli Honors Class. I study how robots can use imperfect 3D maps to decide which motions are feasible.</p>
+<p>My undergraduate work combined LiDAR, inertial measurements and RGB images to reconstruct indoor spaces. I then studied how terrain and aircraft motion limits affect route choice. My current research asks when changing speed makes a previously infeasible route possible.</p>
 </section>
-<section>
-<h2>Publication</h2>
-<article>
+<section><h2>Publications &amp; Patents</h2>
+<article><div class="meta">IEEE EEI 2026 · First author · pp. 657–667</div>
 <h3>Executable 3D Path Planning with Constrained Lazy Theta Star</h3>
-<p>Yehao Fang, H. Wang, H. Ma, Y. Jin, and Z. Zhou. EEI 2026, pp. 657–667.</p>
-<a href="https://doi.org/10.1109/EEI70303.2026.11640480">Paper</a> · <a href="https://github.com/shuchong123/constrained-lazy-theta-3d">Code</a> · <a href="citation.bib" download>BibTeX</a>
-</article>
+<p><strong>Yehao Fang</strong>, Haipeng Wang, Hongbin Ma, Ying Jin, Zhikai Zhou</p>
+<div class="links"><a href="https://doi.org/10.1109/EEI70303.2026.11640480">Paper</a><a href="https://github.com/shuchong123/constrained-lazy-theta-3d">Code</a><a href="citation.bib" download>BibTeX</a></div></article>
+<article><div class="meta">IWACIII 2025 · Springer CCIS, 2026 · Co-author · pp. 157–169</div>
+<h3>Online Model-Pool Selection and Fusion for Adaptive MARL in Wargames</h3>
+<p>Zhikai Zhou, Hongbin Ma, Ying Jin, <strong>Yehao Fang</strong>, Haipeng Wang, Rufei Zhang</p>
+<div class="links"><a href="https://doi.org/10.1007/978-981-95-6733-1_13">Paper</a><span>Code unavailable</span><a href="iwaciii.bib" download>BibTeX</a></div></article>
+<article><div class="meta">Chinese patent application · CN120823464A · 2025</div>
+<h3>Multi-Sensor Fusion for Color Map Reconstruction and Object Detection</h3>
+<p>Hongbin Ma, Xin Wang, <strong>Yehao Fang</strong>, Yanhuan Jiang, Minglei Han, Yiyi Yin</p>
+<div class="links"><a href="https://patents.google.com/patent/CN120823464A/en">Patent</a><a href="https://github.com/shuchong123/rgb-lidar-semantic-mapping-3d">Related code</a><a href="mapping.bib" download>BibTeX</a></div></article>
 </section>
-<section>
-<h2>Selected projects</h2>
-<article>
-<h3>Terrain-aware path planning</h3>
-<p>Explored any-angle search with turn, flight-path angle, and terrain constraints. The companion repository includes an independently runnable grid baseline and a documented ablation smoke test.</p>
-<a href="https://github.com/shuchong123/constrained-lazy-theta-3d">Project repository</a>
-</article>
-<article>
-<h3>Multi-sensor color mapping and indoor object detection</h3>
-<p>Combined LiDAR, inertial measurements, and RGB images for indoor mapping. Integrated image detection and segmentation and evaluated indoor point-cloud detection separately.</p>
-<a href="https://github.com/shuchong123/rgb-lidar-semantic-mapping-3d">Project repository</a>
-</article>
-<article>
-<h3>Variable-speed trajectory planning</h3>
-<p>Current research examines how reachable speeds, available turning space, and terrain clearance jointly affect route choice and closed-loop execution.</p>
-</article>
+<section><h2>Selected Research Projects</h2>
+<article class="project"><img src="terrain-route.png" loading="lazy" alt="A planned route through mountainous terrain">
+<div><h3><a href="https://github.com/shuchong123/constrained-lazy-theta-3d">Constrained 3D path planning</a></h3>
+<p>Can a fixed-wing aircraft follow a route that clears the terrain?</p>
+<p>I incorporated turn, climb and clearance checks into any-angle search and evaluated the planner on 30 terrain queries.</p>
+<p><strong>26/30 successful plans (86.7%)</strong> in the paper’s simulation study.</p></div></article>
+<article class="project"><img src="colored-corridor.png" loading="lazy" alt="Colored point cloud of a corridor from my undergraduate thesis">
+<div><h3><a href="https://github.com/shuchong123/rgb-lidar-semantic-mapping-3d">Indoor mapping and object detection</a></h3>
+<p>How accurately can a mobile sensor rig reconstruct a corridor?</p>
+<p>I calibrated the sensors, adapted R3LIVE, integrated YOLOv5 ONNX inference in C++ and evaluated TR3D on point clouds.</p>
+<p><strong>3.6 cm mapping RMSE</strong> against reference planes within 50 m in my thesis experiments.</p></div></article>
+<article class="project">
+<svg viewBox="0 0 300 198" role="img" aria-label="Terrain and initial state feed speed-aware search, continuous trajectory generation and closed-loop simulation">
+<rect width="300" height="198" fill="#edf4f3"/>
+<g fill="#006a67"><rect x="28" y="54" width="244" height="34" rx="5"/><rect x="28" y="103" width="244" height="34" rx="5"/></g>
+<g text-anchor="middle" font-size="14" font-family="system-ui" fill="#20323c"><text x="150" y="27">Terrain + initial state</text><text x="150" y="48">↓</text><text x="150" y="76" fill="white">Reachable speed intervals</text><text x="150" y="100">↓</text><text x="150" y="125" fill="white">Continuous trajectory</text><text x="150" y="151">↓</text><text x="150" y="176">Closed-loop simulation</text></g></svg>
+<div><h3>Variable-speed trajectory planning</h3>
+<p>Can slowing down before a turn change which route is feasible?</p>
+<p>I track reachable speeds during search and check how adjacent turns share the available straight segment.</p>
+<p><strong>Ongoing study.</strong> I compare fixed and variable speeds over 1–8 km routes in JSBSim, measuring planning time, clearance and tracking error.</p></div></article>
 </section>
-<section>
-<h2>Technical skills</h2>
-<p>Python, C++, ROS, Open3D, OpenCV, ONNX, and JSBSim.</p>
+<section><h2>Technical Skills &amp; Honors</h2>
+<p><strong>3D perception &amp; SLAM</strong> · LiDAR–camera calibration, ROS, R3LIVE, Open3D, TR3D</p>
+<p><strong>Motion planning &amp; control</strong> · Any-angle search, trajectory smoothing, JSBSim</p>
+<p><strong>Multimodal learning &amp; RL</strong> · RGB and point-cloud perception, multi-agent reinforcement learning</p>
+<p><strong>C++ &amp; Python</strong> · OpenCV DNN, ONNX inference, NumPy, SciPy</p>
+<ul><li>Second place, Urban Combat Game Algorithm Challenge Finals, 8th National Wargaming Competition (2024)</li><li>Outstanding Team, Summer Social Practice Program, Teli College, Beijing Institute of Technology (2023)</li></ul>
 </section>
-</main>
-<footer><a href="https://github.com/shuchong123">Yehao Fang on GitHub</a></footer>
-</body>
-</html>
+</main></body></html>
